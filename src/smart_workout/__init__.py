@@ -1,0 +1,2 @@
+"""Smart workout tracking package."""
+

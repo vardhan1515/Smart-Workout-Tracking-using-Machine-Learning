@@ -1,0 +1,158 @@
+{
+  "best_model": "mlp",
+  "feature_set": "feature_set_3",
+  "accuracy": 0.9924650161463939,
+  "classification_report": {
+    "bench": {
+      "precision": 0.9838709677419355,
+      "recall": 0.9891891891891892,
+      "f1-score": 0.9865229110512129,
+      "support": 185.0
+    },
+    "dead": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 178.0
+    },
+    "ohp": {
+      "precision": 0.9782608695652174,
+      "recall": 0.9836065573770492,
+      "f1-score": 0.9809264305177112,
+      "support": 183.0
+    },
+    "rest": {
+      "precision": 1.0,
+      "recall": 0.9770114942528736,
+      "f1-score": 0.9883720930232558,
+      "support": 87.0
+    },
+    "row": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 115.0
+    },
+    "squat": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 181.0
+    },
+    "accuracy": 0.9924650161463939,
+    "macro avg": {
+      "precision": 0.9936886395511921,
+      "recall": 0.9916345401365186,
+      "f1-score": 0.9926369057653633,
+      "support": 929.0
+    },
+    "weighted avg": {
+      "precision": 0.9925057784313163,
+      "recall": 0.9924650161463939,
+      "f1-score": 0.9924700187537554,
+      "support": 929.0
+    }
+  },
+  "all_scores": [
+    {
+      "feature_set": "feature_set_3",
+      "model": "mlp",
+      "accuracy": 0.9924650161463939
+    },
+    {
+      "feature_set": "feature_set_4",
+      "model": "mlp",
+      "accuracy": 0.9892357373519914
+    },
+    {
+      "feature_set": "feature_set_4",
+      "model": "rf",
+      "accuracy": 0.984930032292788
+    },
+    {
+      "feature_set": "feature_set_3",
+      "model": "rf",
+      "accuracy": 0.9817007534983854
+    },
+    {
+      "feature_set": "feature_set_3",
+      "model": "knn",
+      "accuracy": 0.9773950484391819
+    },
+    {
+      "feature_set": "feature_set_4",
+      "model": "knn",
+      "accuracy": 0.9741657696447793
+    },
+    {
+      "feature_set": "feature_set_2",
+      "model": "rf",
+      "accuracy": 0.9698600645855759
+    },
+    {
+      "feature_set": "feature_set_1",
+      "model": "rf",
+      "accuracy": 0.9687836383207751
+    },
+    {
+      "feature_set": "feature_set_4",
+      "model": "dt",
+      "accuracy": 0.9677072120559742
+    },
+    {
+      "feature_set": "feature_set_3",
+      "model": "dt",
+      "accuracy": 0.9537136706135629
+    },
+    {
+      "feature_set": "feature_set_4",
+      "model": "nb",
+      "accuracy": 0.9515608180839612
+    },
+    {
+      "feature_set": "feature_set_2",
+      "model": "mlp",
+      "accuracy": 0.9515608180839612
+    },
+    {
+      "feature_set": "feature_set_2",
+      "model": "knn",
+      "accuracy": 0.9451022604951561
+    },
+    {
+      "feature_set": "feature_set_3",
+      "model": "nb",
+      "accuracy": 0.9440258342303552
+    },
+    {
+      "feature_set": "feature_set_1",
+      "model": "mlp",
+      "accuracy": 0.9407965554359526
+    },
+    {
+      "feature_set": "feature_set_1",
+      "model": "knn",
+      "accuracy": 0.9386437029063509
+    },
+    {
+      "feature_set": "feature_set_1",
+      "model": "dt",
+      "accuracy": 0.93756727664155
+    },
+    {
+      "feature_set": "feature_set_2",
+      "model": "dt",
+      "accuracy": 0.9235737351991389
+    },
+    {
+      "feature_set": "feature_set_2",
+      "model": "nb",
+      "accuracy": 0.8643702906350915
+    },
+    {
+      "feature_set": "feature_set_1",
+      "model": "nb",
+      "accuracy": 0.8611410118406889
+    }
+  ]
+}

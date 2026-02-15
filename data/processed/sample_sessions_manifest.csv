@@ -1,0 +1,15 @@
+sample,sets,exercises,avg_reps_plan,avg_set_sec,avg_rest_sec,approx_total_min
+sample_session_01.csv,4,bench,8.1,31.5,129.3,8.8
+sample_session_02.csv,4,squat,8.9,40.2,153.3,10.5
+sample_session_03.csv,4,dead,6.2,27.0,109.7,7.5
+sample_session_04.csv,4,ohp,7.9,32.2,134.7,9.1
+sample_session_05.csv,4,row,10.0,34.0,149.7,9.9
+sample_session_06.csv,4,bench + dead,7.7,34.0,132.3,9.1
+sample_session_07.csv,4,ohp + squat,9.6,35.0,129.0,9.0
+sample_session_08.csv,4,bench + row,9.8,42.5,139.3,10.0
+sample_session_09.csv,4,bench + squat,9.6,40.5,146.7,10.2
+sample_session_10.csv,4,dead + row,8.2,33.5,127.7,8.8
+sample_session_11.csv,4,bench + ohp,9.1,39.2,118.3,8.7
+sample_session_12.csv,4,dead + squat,8.1,35.0,138.0,9.4
+sample_session_13.csv,4,ohp + row,10.0,41.5,150.7,10.5
+sample_session_14.csv,6,bench + dead + row,9.2,37.3,130.4,14.9

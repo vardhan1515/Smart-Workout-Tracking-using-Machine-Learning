@@ -1,0 +1,31 @@
+{
+  "mae": 0.34615384615384615,
+  "n_sets": 78,
+  "settings": {
+    "bench": {
+      "column": "acc_r",
+      "cutoff": 0.65,
+      "order": 7
+    },
+    "squat": {
+      "column": "acc_x",
+      "cutoff": 0.5,
+      "order": 5
+    },
+    "row": {
+      "column": "acc_z",
+      "cutoff": 1.0,
+      "order": 5
+    },
+    "ohp": {
+      "column": "acc_y",
+      "cutoff": 0.4,
+      "order": 5
+    },
+    "dead": {
+      "column": "acc_y",
+      "cutoff": 0.35,
+      "order": 4
+    }
+  }
+}
